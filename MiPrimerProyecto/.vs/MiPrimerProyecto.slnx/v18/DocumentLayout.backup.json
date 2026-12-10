@@ -1,0 +1,72 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|c:\\users\\latitude 5491\\desktop\\unicaribe\\taller de programacion 4\\miprimerproyecto\\miprimerproyecto\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|solutionrelative:miprimerproyecto\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|c:\\users\\latitude 5491\\desktop\\unicaribe\\taller de programacion 4\\miprimerproyecto\\miprimerproyecto\\data\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|solutionrelative:miprimerproyecto\\data\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|c:\\users\\latitude 5491\\desktop\\unicaribe\\taller de programacion 4\\miprimerproyecto\\miprimerproyecto\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23CDB3B9-22D0-1B04-1DE8-CC11E4EC09EA}|MiPrimerProyecto\\MiPrimerProyecto.csproj|solutionrelative:miprimerproyecto\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\Data\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "MiPrimerProyecto\\Data\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\Data\\DatabaseService.cs",
+              "RelativeToolTip": "MiPrimerProyecto\\Data\\DatabaseService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAcwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T20:20:06.304Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MiPrimerProyecto\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\MainPage.xaml",
+              "RelativeToolTip": "MiPrimerProyecto\\MainPage.xaml",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwFgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-09T19:25:41.656Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "MiPrimerProyecto\\Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\Latitude 5491\\Desktop\\unicaribe\\taller de programacion 4\\MiPrimerProyecto\\MiPrimerProyecto\\Models\\Usuario.cs",
+              "RelativeToolTip": "MiPrimerProyecto\\Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T20:17:45.328Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

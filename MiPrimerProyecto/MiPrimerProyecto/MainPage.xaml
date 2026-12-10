@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="MiPrimerProyecto.MainPage"
+    Title="Gestión de usuarios"
+    BackgroundColor="#F1F5F9">
+
+    <Grid Padding="25"
+          RowDefinitions="Auto,*"
+          RowSpacing="20">
+
+        <!-- FORMULARIO -->
+        <VerticalStackLayout
+            Grid.Row="0"
+            Spacing="12"
+            MaximumWidthRequest="550"
+            HorizontalOptions="Center">
+
+            <Label Text="Gestión de usuarios"
+                   FontSize="28"
+                   FontAttributes="Bold"
+                   TextColor="#172554"
+                   HorizontalOptions="Center"/>
+
+            <Label Text="Registrar nuevo usuario"
+                   FontSize="17"
+                   FontAttributes="Bold"
+                   TextColor="#2563EB"/>
+
+            <Entry x:Name="txtNombre"
+                   Placeholder="Nombre completo"
+                   BackgroundColor="White"
+                   TextColor="#172554"/>
+
+            <Entry x:Name="txtCorreo"
+                   Placeholder="Correo electrónico"
+                   Keyboard="Email"
+                   BackgroundColor="White"
+                   TextColor="#172554"/>
+
+            <Button Text="Guardar usuario"
+                    BackgroundColor="#2563EB"
+                    TextColor="White"
+                    CornerRadius="10"
+                    Clicked="GuardarUsuario_Clicked"/>
+
+            <Label Text="Usuarios registrados"
+                   FontSize="19"
+                   FontAttributes="Bold"
+                   TextColor="#172554"
+                   Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+
+        <!-- LISTA DE USUARIOS -->
+        <CollectionView
+            x:Name="listaUsuarios"
+            Grid.Row="1"
+            SelectionMode="None">
+
+            <CollectionView.EmptyView>
+                <Label Text="Todavía no hay usuarios registrados."
+                       TextColor="Gray"
+                       HorizontalOptions="Center"
+                       VerticalOptions="Center"/>
+            </CollectionView.EmptyView>
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+
+                    <Border
+                        BackgroundColor="White"
+                        Stroke="#E2E8F0"
+                        StrokeThickness="1"
+                        Padding="15"
+                        Margin="0,5"
+                        StrokeShape="RoundRectangle 10">
+
+                        <VerticalStackLayout Spacing="5">
+
+                            <Label Text="{Binding Nombre}"
+                                   FontSize="17"
+                                   FontAttributes="Bold"
+                                   TextColor="#172554"/>
+
+                            <Label Text="{Binding Correo}"
+                                   FontSize="14"
+                                   TextColor="#64748B"/>
+
+                            <Label Text="{Binding Id,
+                                StringFormat='ID: {0}'}"
+                                   FontSize="11"
+                                   TextColor="#94A3B8"/>
+
+                        </VerticalStackLayout>
+
+                    </Border>
+
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+
+</ContentPage>
